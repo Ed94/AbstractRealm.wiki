@@ -14,7 +14,7 @@
 **LAL (Language Abstraction Layer):** C++ Language and STL Wrapping, contextual specifiers and scalability syntax helpers.
 
 **Manifest:** 
-- Cosmos: Global high level concept space.
+- Cosmos: Global high level concept space. (Keeps track of a project scope implementation)
 - ECS (Entity Component System): Your general ECS implementation that can be applied to Levels and/or Worlds
 - Level: Your usual level.
 - States: ECS states, state framework, management, etc.
