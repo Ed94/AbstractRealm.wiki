@@ -5,7 +5,7 @@
 ### Modules:
 
 **Core:**
-- Cycler: Contains execution cycling (Persistent routine to run a thread with).
+- Cycler: Contains execution cycling (Persistent routine to run a executer with).
 - Execution: Contains the platform-agnostic entrypoint of the engine, and execution handling implementation.
 - Dev: Engine Debug / Logging / Monitoring / Profiling.
 - IO: File Input/Output
