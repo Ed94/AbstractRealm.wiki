@@ -13,7 +13,7 @@
 
 **LAL (Language Abstraction Layer):** C++ Language and STL Wrapping, contextual specifiers and scalability syntax helpers.
 
-** Manifest: ** 
+**Manifest:** 
 - Cosmos
 - ECS (Entity Component System)
 - Level
