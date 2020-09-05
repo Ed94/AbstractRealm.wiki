@@ -4,13 +4,16 @@ Abstract Realm uses an ideal approach conceptually to its design. There is extra
 
 The desire is to make the most clear cut case of an implementation for a robust scalable real-time engine. 
 
-
 ## The convention focuses on the following:
 - Clear and concise naming: Mnemonics are avoided unless the names get outrageously long. 
 - Liberal use of contextual identifiers: The engine is designed to be understandable by just reading the name / scope of objects to get full context of their definition.
 - To be used in a modern environment: The implementation is not designed to be read on paper. It expects proper syntax highlighting and is designed to be used with code completion/content assist/code hinting.
 - Library Abstraction done in the LAL(Language Abstraction Layer) Module: The standard library is aliased from there and may have sections of it replaced with a third-party library that implements the same feature.
 - Ideal Visual Alignment of information: If related symbolic information within the implementation can be aligned for ease of legibility it will be.
+
+## Language Abstraction:
+
+- 
 
 
 ## Naming
