@@ -1,6 +1,6 @@
 ## Design:
 
-Abstract Realm uses an ideal approach conceptually to its design. There is extra scrutiny in how the different modules of the engines are organized. Where implementation was traditionally placed in conventional engines is not always followed but is heavily inspired by current open source engines and the engine design outlines provided by the book: "Game Engine Architecture" by Jason Gregory.
+Abstract Realm uses an ideal approach conceptually to its design. There is extra scrutiny in how the different modules of the engine are organized. Where implementation was traditionally placed in conventional engines is not always followed but is heavily inspired by current open source engines and the engine design outlines provided by the book: "Game Engine Architecture" by Jason Gregory.
 
 The desire is to make the most clear cut case of an implementation for a robust scalable real-time engine. 
 
