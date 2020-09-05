@@ -13,8 +13,12 @@ The desire is to make the most clear cut case of an implementation for a robust 
 
 ## Language Abstraction:
 
-- 
+### Pointers: Pointers are not used using the traditional specifier or operators. Instead the following wrap of the specifier and operations are used:
+- ptr<Type>: Type*
+- getAddress(object): &Obj
+- dref(pointer): *pointer
 
+The template specification restores the standard order of const declaration on the symbols. 
 
 ## Naming
 
