@@ -40,7 +40,7 @@ Submodules:
 > - Platform: Defines the basic os platform detection and setup.
 > - Windowing: Platform agnostic windowing setup.
 
-- SAL (Software Abstraction Layer): Thirdparty libraries / SDKs etc, are not directly used in HAL or OSAL (Exception: Vaulted Thermals). They are instead wrapped here to be then hooked up and used by HAL or OSAL.
+- SAL (Software Abstraction Layer): Thirdparty libraries / SDKs etc, are not directly used in HAL or OSAL (Exception: Vaulted Vulkan). They are instead wrapped here to be then hooked up and used by HAL or OSAL.
 > - GLFW: Provides windowing for the engine/editor.
 > - Imgui: Providing the UI low level interface for the GUI of the engine/editor.
 - ThirdParty: 
