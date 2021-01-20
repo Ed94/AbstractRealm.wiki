@@ -22,7 +22,7 @@ The template specification restores the standard order of const declaration on t
 
 ## Naming
 
-Macros: VT_Context_Name_Of_Macro
+Macros: Context_Name_Of_Macro
 
 Enums: ENameOfEnum
 
