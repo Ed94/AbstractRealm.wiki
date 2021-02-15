@@ -45,7 +45,8 @@ Function Parameter names: _lowerCamel
 
 Function stack variable names: lowerCamel
 
-Function static variable names: _UpperCamel
+Function static variable names: _UpperCamel  
+(I need to fix this in a bunch of places, I didn't follow it I believe...)
 
 Type Naming: UpperCamel
 
