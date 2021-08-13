@@ -41,7 +41,7 @@ public: UpperCamel_Upper_Snake
 private: UpperCamel_lower_snake  
 (Where each starts with a verb and the "snake" is specifier)
 
-Function Parameter names: _lowerCamel
+Function Parameter names: _lowerCamel, if a reference out _lowerCamel_out
 
 Function stack variable names: lowerCamel
 
