@@ -15,7 +15,7 @@
 
 **Manifest:** 
 - Cosmos: Global high level concept space. (Keeps track of a project scope implementation)
-- ECS (Entity Component System): Your general ECS implementation that can be applied to Levels and/or Worlds
+- Entities(Entity management system): A entity manager but its not like your usual ECS at all.
 - Level: Your usual level.
 - States: ECS states, state framework, management, etc.
 - World: Multi-level, persistent large scale level spaces.
