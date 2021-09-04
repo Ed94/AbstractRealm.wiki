@@ -69,7 +69,7 @@ SomeType FunctionName() noexcept;
 
 *Exceptions:*
 
-* Forward declarations that are small. (\~<50 characters)
+* Forward declarations that are small. (\~<80 characters)
 * `static` specifier for member functions
 
 ## Function Scope:
