@@ -69,4 +69,4 @@ User: Everything related to user / player interfacing
 
 ## Backend Files
 
-The <ModuleName>_Backend.hpp/cpp files provide module setup, and minimum required shared implementation used throughout the module.
+The `ModuleName#_Backend.hpp/cpp` files provide module setup, and minimum required shared implementation used throughout the module.
