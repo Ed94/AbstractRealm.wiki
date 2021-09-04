@@ -20,9 +20,9 @@ Pointers are not used using the traditional specifier or operators. Instead the 
 
 The template specification restores the standard order of const declaration on the symbols. 
 
-# Naming
+## Naming
 
-# Basic
+### Basic
 
 | Context | Exposure | Style |
 |----|----|----|
