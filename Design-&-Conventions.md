@@ -23,6 +23,11 @@ Pointers are not used using the traditional specifier or operators. Instead the 
 - `getPtr(object): &Obj`
 - `dref(pointer): *pointer`
 
+### References
+The following macro is used:
+#define ref(_TYPE)\
+_TYPE&
+
 The template specification restores the standard order of const declaration on the symbols. 
 
 ## Naming
