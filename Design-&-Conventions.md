@@ -12,6 +12,11 @@ Abstract Realm uses an ideal approach conceptually to its design. The desire is 
 
 ## Language Abstraction:
 
+# Kleene star and ampersand notation as a specifier or operator in C/C++ is a bad abstraction.
+
+If you can wrap them, wrap them. They come from math, and even in math notation they are confusing. 
+Unfortunately its not possible to preserve the same compiler behavior if the reference declaration `Type& Identifier` is used. So they will not be wrapped, instead a macro is used.
+
 ### Pointers: 
 Pointers are not used using the traditional specifier or operators. Instead the following wrap of the specifier and operations are used:
 - `ptr<Type>: Type*`
@@ -85,7 +90,3 @@ If you mentally keep this in mind, all templated code should make sense to you.
 
 
 # Different execution contexts should use different function scopes or implementations.
-
-# C/C++ Indirection Operators are shit.
-
-If you can wrap them, wrap them. They come from math, and even in math notation they are confusing. 
