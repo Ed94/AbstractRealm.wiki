@@ -25,7 +25,7 @@ Pointers are not used using the traditional specifier or operators. Instead the 
 
 ### References
 The following macro is used:  
-```
+```cpp
 #define ref(_TYPE)\
 _TYPE&
 ```
