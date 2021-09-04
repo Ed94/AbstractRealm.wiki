@@ -36,7 +36,7 @@ SymbolSignatureLine
 
 Exceptions:
 
-* Forward declarations that are small (\~<50 characters)
+* Forward declarations that are small (\~<80 characters)
 
 ### Instance Declaration
 
