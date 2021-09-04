@@ -39,7 +39,7 @@ The template specification restores the standard order of const declaration on t
 | Context | Exposure | Style |
 |----|----|----|
 | Macros |    | Context_Name_Of_Macro |
-| Macro Parameter |    | __TYPE |
+| Macro Parameter |    | __UPPERCASE |
 | Namespaces |    | UpperCamel |
 | Enums |    | ENameOfEnum |
 | Constants (CT) or Static Data | Global (Cpp, Object Linkage) | UpperCamel |
