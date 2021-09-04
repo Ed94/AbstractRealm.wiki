@@ -6,10 +6,12 @@
 
 **Core:**
 - Cycler: Contains execution cycling (Persistent routine to run a executer with).
+- Exceptions: Exception handling.
 - Execution: Contains the platform-agnostic entrypoint of the engine, and execution handling implementation.
 - Dev: Engine Debug / Logging / Monitoring / Profiling.
 - IO: File Input/Output
 - Memory: Engine Level Memory Management
+- Objects: Engine Level Objects
 
 **LAL (Language Abstraction Layer):** C++ Language and STL Wrapping, contextual specifiers and scalability syntax helpers.
 
