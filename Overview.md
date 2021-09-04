@@ -48,7 +48,7 @@ Submodules:
 > - Platform: Defines the basic OS platform detection and setup.
 > - Windowing: Platform agnostic windowing setup.
 
-- TPAL (Third-party Abstraction Layer): Third-party libraries / SDKs etc, are not directly used in HAL or OSAL (Exception: Hardware APIs). They are instead wrapped here to be then hooked up and used by HAL or OSAL.
+- TPAL (Third-party Abstraction Layer): Third-party libraries / SDKs etc, are not directly used in PAL (Exception: Hardware APIs). They are instead wrapped here to be then hooked up and used by backend of PAL.
 > - GLFW: Provides windowing for the engine/editor.
 > - Imgui: Providing the UI low level interface for the GUI of the engine/editor.
 - ThirdParty: 
