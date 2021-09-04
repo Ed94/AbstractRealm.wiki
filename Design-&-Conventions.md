@@ -15,7 +15,7 @@ Abstract Realm uses an ideal approach conceptually to its design. The desire is 
 # Kleene star and ampersand notation as a specifier or operator in C/C++ is a bad abstraction.
 
 If you can wrap them, wrap them. They come from math, and even in math notation they are confusing. 
-Unfortunately its not possible to preserve the same compiler behavior if the reference declaration `Type& Identifier` is used. So they will not be wrapped, instead a macro is used.
+Unfortunately its not possible to preserve the same compiler behavior if the reference declaration `Type& Identifier` is wrapped with a typedef. So instead a macro is used.
 
 ### Pointers: 
 Pointers are not used using the traditional specifier or operators. Instead the following wrap of the specifier and operations are used:
