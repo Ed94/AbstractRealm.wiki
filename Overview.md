@@ -33,7 +33,7 @@
 Submodules:
 
 - HAL (Hardware Abstraction Layer):
-> - GPU: GPU API Abstraction
+> - GPU: GPU API Abstraction, and engine geared drivers
 > > - Methane (Not setup)
 > > - Vulkan (Has barebones setup)
 > - HID (Human Interface Device): Input device management.
