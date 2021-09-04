@@ -20,35 +20,39 @@ Pointers are not used using the traditional specifier or operators. Instead the 
 
 The template specification restores the standard order of const declaration on the symbols. 
 
-## Naming
+# Naming
 
-Macros: Context_Name_Of_Macro
+# Basic
 
-Enums: ENameOfEnum
+| Context | Exposure | Style |
+|----|----|----|
+| Macros |    | Context_Name_Of_Macro |
+| Namespaces |    | UpperCamel |
+| Enums |    | ENameOfEnum |
+| Constants (CT) or Static Data | Global (Cpp, Object Linkage) | UpperCamel |
+|    | Global (Everywhere), Banned tho | LinkageExposed_UpperCamel |
+| Language Provided Type |    | lowerCamel |
+| POD |    | lowerCamel |
+| Class or Structs |    | UpperCamel |
+| Member Data | public | UpperCamel |
+|    | protected | lowerCamel |
+|    | private | lowerCamel |
+| Member Functions | public | UpperCamel_Upper_Snake |
+|    | protected | UpperCamel_lower_snake |
+|    | private | lowerCamel_lower_snake |
+| Functions | Global (Everywhere) | UpperCamel_Upper_Snake |
+|    | Object Linkage (Cpp Private) | UpperCamel_lower_snake |
+| Type Aliasing (Class / Struct) |    | UpperCamel |
+| Type Aliasing (Langauge Provided or POD) |    | lowerCamel |
+| Templates (Class and Struct) |    | TUpperCamel |
+| Function Parameter (Pass by copy or readonly) |    | _lowerCamel |
+| Function Parameter(Pass by reference, non-readonly, expected to mutate, already exists) |    | _lowerCamel_in |
+| Function Parameter(Expected to format/write to/allocate) |    | _lowerCamel_out |
+| Function Stack Variables |    | lowerCamel |
+| Function Static Variable |    | _UpperCamel |
+| Literals |    | _lowerCamel |
 
-Global Constants or Variables: UpperCamel
-
-Struct Members: UpperCamel
-
-Class Members:
-- Public: UpperCamel
-- Protected: lowerCamel
-- Private: lowerCamel
-
-Functions names: (Currently UpperCamel)  
-(In future update)  
-public: UpperCamel_Upper_Snake  
-private: UpperCamel_lower_snake  
-(Where each starts with a verb and the "snake" is specifier)
-
-Function Parameter names: _lowerCamel, if a reference out _lowerCamel_out
-
-Function stack variable names: lowerCamel
-
-Function static variable names: _UpperCamel  
-(I need to fix this in a bunch of places, I didn't follow it I believe...)
-
-Type Naming: UpperCamel
+# 
 
 ## Referencing Preferred
 
