@@ -19,7 +19,8 @@ Unfortunately its not possible to preserve the same compiler behavior if the ref
 
 ### Pointers: 
 Pointers are not used using the traditional specifier or operators. Instead the following wrap of the specifier and operations are used:
-- `ptr<Type>: Type*`
+- ```cpp
+ptr<Type>: Type*```
 - `getPtr(object): &Obj`
 - `dref(pointer): *pointer`
 
