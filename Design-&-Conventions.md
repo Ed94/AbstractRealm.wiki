@@ -52,36 +52,40 @@ The template specification restores the standard order of const declaration on t
 | Function Static Variable |    | _UpperCamel |
 | Literals |    | _lowerCamel |
 
-Compile-Time Deduction Preferred over Preprocessor deduction:
+# Best Practices
+
+# Compile-Time Deduction Preferred over Preprocessor deduction:
 
 If its possible to use constant expressions or templates in place of preprocessor macros they will be used.
 
 Exceptions:
 
-Defining library use options that would "uglify" the implementation if Macros were not used. (Example: Omitting entire sections of implementation from being defined, this is quite egregious in template implementation as compared to macros)
+* Defining library use options that would "uglify" the implementation if Macros were not used. (Example: Omitting entire sections of implementation from being defined, this is quite egregious in template implementation as compared to macros)
 
-Referencing Preferred
+# Referencing Preferred
 
 If possible, a reference will be used over a pointer indirection. The only case for using pointer indirection is for parameters or members that are intended to hold optional data or arrays of data.
 
-Function parameters should not exceed more than 6 members
+# Function parameters should not exceed more than 6 members
 
 Sometimes its useful to have more, but in most cases your better off considering a pod struct reference at minimum for sending over parameters beyond this number.
 
-Singleton interfaces should start out as namespace function members
+# Singleton interfaces should start out as namespace function members
 
 Or derived from related functions that produce an interface for a set of features or functionality.
 
 Refactoring them into a static class is easy.
 
+
 Platform abstraction should be done using a Template Interface Maker Pattern. (See abstract realm’s PAL module to see many cases of this being used.
 
-Templates = Compiler make a linkable symbol and its implementation for me or determine if you can make it for me
+# Templates = Compiler make a linkable symbol and its implementation for me or determine if you can make it for me
 
 If you mentally keep this in mind, all templated code should make sense to you.
 
-Different execution contexts should use different function scopes or implementations.
 
-C/C++ Indirection Operators are shit.
+# Different execution contexts should use different function scopes or implementations.
 
-If you can wrap them, wrap them. They come from math, and even in math notation they are confusing.
+# C/C++ Indirection Operators are shit.
+
+If you can wrap them, wrap them. They come from math, and even in math notation they are confusing. 
