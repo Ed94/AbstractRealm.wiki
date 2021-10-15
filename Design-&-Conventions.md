@@ -61,6 +61,8 @@ The template specification restores the standard order of const declaration on t
 | Function Static Variable |    | _UpperCamel |
 | Literals |    | _lowerCamel |
 
+Note: There are cases where I don't follow this although I try to make that infrequent (its mostly in the LAL, or in outside cases mostly due to not realizing I did not)
+
 # Best Practices
 
 # Compile-Time Deduction Preferred over Preprocessor deduction:
