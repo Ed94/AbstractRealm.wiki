@@ -12,7 +12,7 @@ Abstract Realm uses an ideal approach conceptually to its design. The desire is 
 
 ## Language Abstraction:
 
-# The indirection asterisk and ampersand notations as a specifier or operator in C/C++ is a bad abstraction.
+### The indirection asterisk and ampersand notations as a specifier or operator in C/C++ is a bad abstraction.
 
 If you can wrap them, wrap them. They come from formal language and mathematical notation, and even in those subjects, they are confusing. 
 Unfortunately its not possible to preserve the same compiler behavior if the reference declaration `Type& Identifier` is wrapped with a typedef or a macro. So it will be used as usual.
